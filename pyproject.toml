@@ -19,10 +19,10 @@ profile = "black"
 
 [tool.poetry]
 name = "volttron-transactive-node"
-version = "0.1.0"
+version = "1.0.0"
 description = "VOLTTRON agent that runs a TENT transactive node on the message bus"
 authors = ["TENT Team <volttron@pnnl.gov>"]
-license = "Apache License 2.0"
+license = "Apache-2.0"
 readme = "README.md"
 repository = "https://github.com/volttron/TransactiveNodeAgent"
 homepage = "https://github.com/volttron/TransactiveNodeAgent"

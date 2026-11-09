@@ -330,3 +330,9 @@ python -m pytest
 
 The suite covers the data manager, the subscription wrapper, the state-machine loop, configuration NEW and UPDATE, the
 meter point, the ILC actuation manager, the weather.gov model and every file in `sample_config/`.
+
+## License
+
+This project is licensed under the Apache License, Version 2.0; see [LICENSE](LICENSE) for the terms and
+[NOTICE](NOTICE) for the copyright notice and the United States Government disclaimer. Copyright (c) 2022-2026,
+Battelle Memorial Institute.
